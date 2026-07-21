@@ -1,0 +1,6 @@
+{
+  "name": "Telefónica Digital Edge",
+  "description": "Plataforma de capacitación profesional en Inteligencia Artificial y transformación digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
